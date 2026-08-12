@@ -1,0 +1,25 @@
+:root {
+    --blue-200: hsl(224, 100%, 95%)
+    --blue-400: hsl(220, 100%, 64%)
+    --blue-600: hsl(228, 100%, 60%)
+    --blue-700: hsl(228, 99%, 58%)
+}
+
+
+
+
+
+
+
+
+
+body {
+    background-color: var(--blue-700);
+}
+
+.line {
+  background-color: hsl(21, 99%, 58%);;
+  padding: 20px;
+  border-bottom: 5px;
+  margin-bottom: 20px;  /* Adds space between cards */
+}
